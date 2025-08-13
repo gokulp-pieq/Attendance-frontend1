@@ -1,0 +1,224 @@
+2025-08-13 00:32:51,777 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering jersey handler with root path prefix: /
+2025-08-13 00:32:51,778 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering admin handler with root path prefix: /
+2025-08-13 00:32:51,788 [main] INFO  io.dropwizard.server.ServerFactory - Starting Application
+2025-08-13 00:32:51,849 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened application@4f169009{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 00:32:51,849 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened admin@9dada78{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 00:32:51,851 [main] INFO  org.eclipse.jetty.server.Server - jetty-9.4.35.v20201120; built: 2020-11-20T21:17:03.964Z; git: bdc54f03a5e0a7e280fab27f55c3c75ee8da89fb; jvm 21.0.8+9-LTS
+2025-08-13 00:32:52,300 [main] INFO  io.dropwizard.jersey.DropwizardResourceConfig - The following paths were found for the configured resources:
+
+    GET     /attendance/all (com.gokul.resource.AttendanceResource)
+    GET     /attendance/all/incomplete (com.gokul.resource.AttendanceResource)
+    POST    /attendance/checkin (com.gokul.resource.AttendanceResource)
+    PUT     /attendance/checkout (com.gokul.resource.AttendanceResource)
+    GET     /attendance/workSummary (com.gokul.resource.AttendanceResource)
+    POST    /employee (com.gokul.resource.EmployeeResource)
+    GET     /employee/all (com.gokul.resource.EmployeeResource)
+    GET     /employee/login (com.gokul.resource.EmployeeResource)
+    DELETE  /employee/{empId} (com.gokul.resource.EmployeeResource)
+
+2025-08-13 00:32:52,301 [main] WARN  org.glassfish.jersey.internal.Errors - The following warnings have been detected: WARNING: A HTTP GET method, public final javax.ws.rs.core.Response com.gokul.resource.EmployeeResource.login(com.gokul.dto.LogInRequest), should not consume any entity.
+
+2025-08-13 00:32:52,302 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@76e6c070{/,null,AVAILABLE}
+2025-08-13 00:32:52,305 [main] INFO  io.dropwizard.setup.AdminEnvironment - tasks = 
+
+    POST    /tasks/log-level (io.dropwizard.servlets.tasks.LogConfigurationTask)
+    POST    /tasks/gc (io.dropwizard.servlets.tasks.GarbageCollectionTask)
+
+2025-08-13 00:32:52,305 [main] WARN  io.dropwizard.setup.AdminEnvironment - 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!    THIS APPLICATION HAS NO HEALTHCHECKS. THIS MEANS YOU WILL NEVER KNOW      !
+!     IF IT DIES IN PRODUCTION, WHICH MEANS YOU WILL NEVER KNOW IF YOU'RE      !
+!    LETTING YOUR USERS DOWN. YOU SHOULD ADD A HEALTHCHECK FOR EACH OF YOUR    !
+!         APPLICATION'S DEPENDENCIES WHICH FULLY (BUT LIGHTLY) TESTS IT.       !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+2025-08-13 00:32:52,306 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@5fb7ab9c{/,null,AVAILABLE}
+2025-08-13 00:32:52,386 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started application@4f169009{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 00:32:52,398 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started admin@9dada78{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 00:32:52,398 [main] INFO  org.eclipse.jetty.server.Server - Started @1890ms
+2025-08-13 00:50:48,167 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering jersey handler with root path prefix: /
+2025-08-13 00:50:48,170 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering admin handler with root path prefix: /
+2025-08-13 00:50:48,181 [main] INFO  io.dropwizard.server.ServerFactory - Starting Application
+2025-08-13 00:50:48,261 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened application@4f169009{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 00:50:48,261 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened admin@9dada78{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 00:50:48,263 [main] INFO  org.eclipse.jetty.server.Server - jetty-9.4.35.v20201120; built: 2020-11-20T21:17:03.964Z; git: bdc54f03a5e0a7e280fab27f55c3c75ee8da89fb; jvm 21.0.8+9-LTS
+2025-08-13 00:50:48,759 [main] INFO  io.dropwizard.jersey.DropwizardResourceConfig - The following paths were found for the configured resources:
+
+    GET     /attendance/all (com.gokul.resource.AttendanceResource)
+    GET     /attendance/all/incomplete (com.gokul.resource.AttendanceResource)
+    POST    /attendance/checkin (com.gokul.resource.AttendanceResource)
+    PUT     /attendance/checkout (com.gokul.resource.AttendanceResource)
+    GET     /attendance/workSummary (com.gokul.resource.AttendanceResource)
+    POST    /employee (com.gokul.resource.EmployeeResource)
+    GET     /employee/all (com.gokul.resource.EmployeeResource)
+    POST    /employee/login (com.gokul.resource.EmployeeResource)
+    DELETE  /employee/{empId} (com.gokul.resource.EmployeeResource)
+
+2025-08-13 00:50:48,760 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@11399548{/,null,AVAILABLE}
+2025-08-13 00:50:48,763 [main] INFO  io.dropwizard.setup.AdminEnvironment - tasks = 
+
+    POST    /tasks/log-level (io.dropwizard.servlets.tasks.LogConfigurationTask)
+    POST    /tasks/gc (io.dropwizard.servlets.tasks.GarbageCollectionTask)
+
+2025-08-13 00:50:48,763 [main] WARN  io.dropwizard.setup.AdminEnvironment - 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!    THIS APPLICATION HAS NO HEALTHCHECKS. THIS MEANS YOU WILL NEVER KNOW      !
+!     IF IT DIES IN PRODUCTION, WHICH MEANS YOU WILL NEVER KNOW IF YOU'RE      !
+!    LETTING YOUR USERS DOWN. YOU SHOULD ADD A HEALTHCHECK FOR EACH OF YOUR    !
+!         APPLICATION'S DEPENDENCIES WHICH FULLY (BUT LIGHTLY) TESTS IT.       !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+2025-08-13 00:50:48,764 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@615e83ac{/,null,AVAILABLE}
+2025-08-13 00:50:48,863 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started application@4f169009{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 00:50:48,876 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started admin@9dada78{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 00:50:48,877 [main] INFO  org.eclipse.jetty.server.Server - Started @2110ms
+2025-08-13 01:01:53,336 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering jersey handler with root path prefix: /
+2025-08-13 01:01:53,339 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering admin handler with root path prefix: /
+2025-08-13 01:01:53,348 [main] INFO  io.dropwizard.server.ServerFactory - Starting Application
+2025-08-13 01:01:53,422 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened application@4f169009{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 01:01:53,422 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened admin@9dada78{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 01:01:53,424 [main] INFO  org.eclipse.jetty.server.Server - jetty-9.4.35.v20201120; built: 2020-11-20T21:17:03.964Z; git: bdc54f03a5e0a7e280fab27f55c3c75ee8da89fb; jvm 21.0.8+9-LTS
+2025-08-13 01:01:53,901 [main] INFO  io.dropwizard.jersey.DropwizardResourceConfig - The following paths were found for the configured resources:
+
+    GET     /attendance/all (com.gokul.resource.AttendanceResource)
+    GET     /attendance/all/incomplete (com.gokul.resource.AttendanceResource)
+    POST    /attendance/checkin (com.gokul.resource.AttendanceResource)
+    PUT     /attendance/checkout (com.gokul.resource.AttendanceResource)
+    GET     /attendance/workSummary (com.gokul.resource.AttendanceResource)
+    POST    /employee (com.gokul.resource.EmployeeResource)
+    GET     /employee/all (com.gokul.resource.EmployeeResource)
+    POST    /employee/login (com.gokul.resource.EmployeeResource)
+    DELETE  /employee/{empId} (com.gokul.resource.EmployeeResource)
+
+2025-08-13 01:01:53,902 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@11399548{/,null,AVAILABLE}
+2025-08-13 01:01:53,905 [main] INFO  io.dropwizard.setup.AdminEnvironment - tasks = 
+
+    POST    /tasks/log-level (io.dropwizard.servlets.tasks.LogConfigurationTask)
+    POST    /tasks/gc (io.dropwizard.servlets.tasks.GarbageCollectionTask)
+
+2025-08-13 01:01:53,905 [main] WARN  io.dropwizard.setup.AdminEnvironment - 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!    THIS APPLICATION HAS NO HEALTHCHECKS. THIS MEANS YOU WILL NEVER KNOW      !
+!     IF IT DIES IN PRODUCTION, WHICH MEANS YOU WILL NEVER KNOW IF YOU'RE      !
+!    LETTING YOUR USERS DOWN. YOU SHOULD ADD A HEALTHCHECK FOR EACH OF YOUR    !
+!         APPLICATION'S DEPENDENCIES WHICH FULLY (BUT LIGHTLY) TESTS IT.       !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+2025-08-13 01:01:53,906 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@615e83ac{/,null,AVAILABLE}
+2025-08-13 01:01:53,985 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started application@4f169009{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 01:01:54,000 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started admin@9dada78{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 01:01:54,001 [main] INFO  org.eclipse.jetty.server.Server - Started @2104ms
+2025-08-13 01:13:26,708 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering jersey handler with root path prefix: /
+2025-08-13 01:13:26,711 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering admin handler with root path prefix: /
+2025-08-13 01:13:26,723 [main] INFO  io.dropwizard.server.ServerFactory - Starting Application
+2025-08-13 01:13:26,807 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened application@1ff15a50{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 01:13:26,807 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened admin@217c23ce{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 01:13:26,809 [main] INFO  org.eclipse.jetty.server.Server - jetty-9.4.35.v20201120; built: 2020-11-20T21:17:03.964Z; git: bdc54f03a5e0a7e280fab27f55c3c75ee8da89fb; jvm 21.0.8+9-LTS
+2025-08-13 01:13:27,299 [main] INFO  io.dropwizard.jersey.DropwizardResourceConfig - The following paths were found for the configured resources:
+
+    GET     /attendance/all (com.gokul.resource.AttendanceResource)
+    GET     /attendance/all/incomplete (com.gokul.resource.AttendanceResource)
+    POST    /attendance/checkin (com.gokul.resource.AttendanceResource)
+    PUT     /attendance/checkout (com.gokul.resource.AttendanceResource)
+    GET     /attendance/workSummary (com.gokul.resource.AttendanceResource)
+    POST    /employee (com.gokul.resource.EmployeeResource)
+    GET     /employee/all (com.gokul.resource.EmployeeResource)
+    POST    /employee/login (com.gokul.resource.EmployeeResource)
+    DELETE  /employee/{empId} (com.gokul.resource.EmployeeResource)
+
+2025-08-13 01:13:27,300 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@f03ee8f{/,null,AVAILABLE}
+2025-08-13 01:13:27,303 [main] INFO  io.dropwizard.setup.AdminEnvironment - tasks = 
+
+    POST    /tasks/log-level (io.dropwizard.servlets.tasks.LogConfigurationTask)
+    POST    /tasks/gc (io.dropwizard.servlets.tasks.GarbageCollectionTask)
+
+2025-08-13 01:13:27,303 [main] WARN  io.dropwizard.setup.AdminEnvironment - 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!    THIS APPLICATION HAS NO HEALTHCHECKS. THIS MEANS YOU WILL NEVER KNOW      !
+!     IF IT DIES IN PRODUCTION, WHICH MEANS YOU WILL NEVER KNOW IF YOU'RE      !
+!    LETTING YOUR USERS DOWN. YOU SHOULD ADD A HEALTHCHECK FOR EACH OF YOUR    !
+!         APPLICATION'S DEPENDENCIES WHICH FULLY (BUT LIGHTLY) TESTS IT.       !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+2025-08-13 01:13:27,304 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@2eebce87{/,null,AVAILABLE}
+2025-08-13 01:13:27,418 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started application@1ff15a50{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 01:13:27,430 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started admin@217c23ce{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 01:13:27,430 [main] INFO  org.eclipse.jetty.server.Server - Started @2013ms
+2025-08-13 09:48:48,929 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering jersey handler with root path prefix: /
+2025-08-13 09:48:48,931 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering admin handler with root path prefix: /
+2025-08-13 09:48:49,045 [main] INFO  io.dropwizard.server.ServerFactory - Starting Application
+2025-08-13 09:48:49,115 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened application@1ff15a50{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 09:48:49,115 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened admin@217c23ce{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 09:48:49,117 [main] INFO  org.eclipse.jetty.server.Server - jetty-9.4.35.v20201120; built: 2020-11-20T21:17:03.964Z; git: bdc54f03a5e0a7e280fab27f55c3c75ee8da89fb; jvm 21.0.8+9-LTS
+2025-08-13 09:48:49,639 [main] INFO  io.dropwizard.jersey.DropwizardResourceConfig - The following paths were found for the configured resources:
+
+    GET     /attendance/all (com.gokul.resource.AttendanceResource)
+    GET     /attendance/all/incomplete (com.gokul.resource.AttendanceResource)
+    POST    /attendance/checkin (com.gokul.resource.AttendanceResource)
+    PUT     /attendance/checkout (com.gokul.resource.AttendanceResource)
+    GET     /attendance/workSummary (com.gokul.resource.AttendanceResource)
+    POST    /employee (com.gokul.resource.EmployeeResource)
+    GET     /employee/all (com.gokul.resource.EmployeeResource)
+    POST    /employee/login (com.gokul.resource.EmployeeResource)
+    DELETE  /employee/{empId} (com.gokul.resource.EmployeeResource)
+
+2025-08-13 09:48:49,640 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@f03ee8f{/,null,AVAILABLE}
+2025-08-13 09:48:49,643 [main] INFO  io.dropwizard.setup.AdminEnvironment - tasks = 
+
+    POST    /tasks/log-level (io.dropwizard.servlets.tasks.LogConfigurationTask)
+    POST    /tasks/gc (io.dropwizard.servlets.tasks.GarbageCollectionTask)
+
+2025-08-13 09:48:49,644 [main] WARN  io.dropwizard.setup.AdminEnvironment - 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!    THIS APPLICATION HAS NO HEALTHCHECKS. THIS MEANS YOU WILL NEVER KNOW      !
+!     IF IT DIES IN PRODUCTION, WHICH MEANS YOU WILL NEVER KNOW IF YOU'RE      !
+!    LETTING YOUR USERS DOWN. YOU SHOULD ADD A HEALTHCHECK FOR EACH OF YOUR    !
+!         APPLICATION'S DEPENDENCIES WHICH FULLY (BUT LIGHTLY) TESTS IT.       !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+2025-08-13 09:48:49,644 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@2eebce87{/,null,AVAILABLE}
+2025-08-13 09:48:49,730 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started application@1ff15a50{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 09:48:49,742 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started admin@217c23ce{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 09:48:49,743 [main] INFO  org.eclipse.jetty.server.Server - Started @2259ms
+2025-08-13 10:04:58,391 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering jersey handler with root path prefix: /
+2025-08-13 10:04:58,395 [main] INFO  io.dropwizard.server.DefaultServerFactory - Registering admin handler with root path prefix: /
+2025-08-13 10:04:58,408 [main] INFO  io.dropwizard.server.ServerFactory - Starting Application
+2025-08-13 10:04:58,495 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened application@1ff15a50{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 10:04:58,495 [main] INFO  org.eclipse.jetty.setuid.SetUIDListener - Opened admin@217c23ce{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 10:04:58,496 [main] INFO  org.eclipse.jetty.server.Server - jetty-9.4.35.v20201120; built: 2020-11-20T21:17:03.964Z; git: bdc54f03a5e0a7e280fab27f55c3c75ee8da89fb; jvm 21.0.8+9-LTS
+2025-08-13 10:04:59,034 [main] INFO  io.dropwizard.jersey.DropwizardResourceConfig - The following paths were found for the configured resources:
+
+    GET     /attendance/all (com.gokul.resource.AttendanceResource)
+    GET     /attendance/all/incomplete (com.gokul.resource.AttendanceResource)
+    POST    /attendance/checkin (com.gokul.resource.AttendanceResource)
+    PUT     /attendance/checkout (com.gokul.resource.AttendanceResource)
+    GET     /attendance/workSummary (com.gokul.resource.AttendanceResource)
+    POST    /employee (com.gokul.resource.EmployeeResource)
+    GET     /employee/all (com.gokul.resource.EmployeeResource)
+    POST    /employee/login (com.gokul.resource.EmployeeResource)
+    DELETE  /employee/{empId} (com.gokul.resource.EmployeeResource)
+
+2025-08-13 10:04:59,036 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@f03ee8f{/,null,AVAILABLE}
+2025-08-13 10:04:59,039 [main] INFO  io.dropwizard.setup.AdminEnvironment - tasks = 
+
+    POST    /tasks/log-level (io.dropwizard.servlets.tasks.LogConfigurationTask)
+    POST    /tasks/gc (io.dropwizard.servlets.tasks.GarbageCollectionTask)
+
+2025-08-13 10:04:59,040 [main] WARN  io.dropwizard.setup.AdminEnvironment - 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!    THIS APPLICATION HAS NO HEALTHCHECKS. THIS MEANS YOU WILL NEVER KNOW      !
+!     IF IT DIES IN PRODUCTION, WHICH MEANS YOU WILL NEVER KNOW IF YOU'RE      !
+!    LETTING YOUR USERS DOWN. YOU SHOULD ADD A HEALTHCHECK FOR EACH OF YOUR    !
+!         APPLICATION'S DEPENDENCIES WHICH FULLY (BUT LIGHTLY) TESTS IT.       !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+2025-08-13 10:04:59,040 [main] INFO  org.eclipse.jetty.server.handler.ContextHandler - Started i.d.j.MutableServletContextHandler@2eebce87{/,null,AVAILABLE}
+2025-08-13 10:04:59,139 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started application@1ff15a50{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2025-08-13 10:04:59,152 [main] INFO  org.eclipse.jetty.server.AbstractConnector - Started admin@217c23ce{HTTP/1.1, (http/1.1)}{0.0.0.0:8081}
+2025-08-13 10:04:59,153 [main] INFO  org.eclipse.jetty.server.Server - Started @2162ms
